@@ -1,0 +1,24 @@
+# Local-only material: course starter files, submission bundle, working notes
+_local/
+
+# Course-provided inputs and raw data (not redistributed)
+*.dcm
+sample_labels.csv
+data/
+
+# Generated archives, caches and logs
+*.zip
+outputs/cache/
+outputs/checkpoints/
+outputs/*.log
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.log
+
+# Editor and OS files
+.DS_Store
+.env
+.venv/
+venv/
+.claude/

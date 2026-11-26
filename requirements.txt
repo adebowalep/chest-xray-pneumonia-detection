@@ -1,0 +1,16 @@
+# Python 3.7.6. Pinned versions are the ones recorded by the training run
+# (outputs/metrics.json) and the inference notebook.
+tensorflow==2.1.0
+numpy==1.18.1
+pandas==1.0.1
+scikit-learn==0.22.2.post1
+pydicom==1.4.2
+
+# Version not recorded
+matplotlib
+scipy
+Pillow
+jupyter
+
+# Only for scripts/build_fda_pdf.py
+reportlab
