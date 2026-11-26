@@ -1,0 +1,238 @@
+{
+  "n_images": 112120,
+  "n_patients": 30805,
+  "n_pos": 1431,
+  "n_neg": 110689,
+  "prevalence": 0.012763110952550838,
+  "pos_patients": 1008,
+  "missing_values": 0,
+  "duplicate_rows": 0,
+  "duplicate_names": 0,
+  "bad_age_rows": 16,
+  "bad_age_pos": 1,
+  "gender_conflict_patients": 0,
+  "label_counts": {
+    "Hernia": 227,
+    "Pneumonia": 1431,
+    "Fibrosis": 1686,
+    "Edema": 2303,
+    "Emphysema": 2516,
+    "Cardiomegaly": 2776,
+    "Pleural_Thickening": 3385,
+    "Consolidation": 4667,
+    "Pneumothorax": 5302,
+    "Mass": 5782,
+    "Nodule": 6331,
+    "Atelectasis": 11559,
+    "Effusion": 13317,
+    "Infiltration": 19894,
+    "No Finding": 60361
+  },
+  "comorbidity_pct_pos": {
+    "Infiltration": 42.27812718378756,
+    "Edema": 23.75960866526904,
+    "Effusion": 18.798043326345212,
+    "Atelectasis": 18.3088749126485,
+    "Consolidation": 8.59538784067086,
+    "Mass": 4.96156533892383,
+    "Nodule": 4.8916841369671555,
+    "Pleural_Thickening": 3.3542976939203357,
+    "Cardiomegaly": 2.86512928022362,
+    "Pneumothorax": 2.86512928022362,
+    "Emphysema": 1.6072676450034942,
+    "Fibrosis": 0.7686932215234101,
+    "Hernia": 0.20964360587002098
+  },
+  "comorbidity_pct_neg": {
+    "Infiltration": 17.426302523285962,
+    "Edema": 1.7734372882580924,
+    "Effusion": 11.787982545691081,
+    "Atelectasis": 10.206072870836307,
+    "Consolidation": 4.105195638229634,
+    "Mass": 5.159500944086584,
+    "Nodule": 5.656388620368781,
+    "Pleural_Thickening": 3.0147530468248878,
+    "Cardiomegaly": 2.470886899330557,
+    "Pneumothorax": 4.752956481673879,
+    "Emphysema": 2.2522563217663905,
+    "Fibrosis": 1.5132488323139606,
+    "Hernia": 0.20236879906765803
+  },
+  "pneumonia_alone_frac": 0.22501747030048916,
+  "neg_with_other_disease_frac": 0.4546793267623702,
+  "pneumonia_infil_or_consol_frac": 0.480083857442348,
+  "images_per_patient_mean": 3.639668884921279,
+  "images_per_patient_median": 1.0,
+  "images_per_patient_max": 184,
+  "multi_image_patient_frac": 0.4318130173673105,
+  "age_mean": 46.872573681581386,
+  "age_median": 49.0,
+  "age_mean_pos": 44.67062937062937,
+  "age_mean_neg": 46.90102463089795,
+  "age_p1": 9.0,
+  "age_p99": 79.0,
+  "under18_images": 5241,
+  "adult_18_89_frac": 0.9526689502604724,
+  "by_age_group": {
+    "0-17": {
+      "images": 5241,
+      "pneumonia": 108,
+      "prevalence": 0.0206067544361763,
+      "% of all images": 4.675123099978591,
+      "% of pneumonia images": 7.5524475524475525,
+      "ci95": 0.0038462042345491637
+    },
+    "18-29": {
+      "images": 14381,
+      "pneumonia": 208,
+      "prevalence": 0.014463528266462694,
+      "% of all images": 12.828266609576822,
+      "% of pneumonia images": 14.545454545454545,
+      "ci95": 0.0019513492372087787
+    },
+    "30-44": {
+      "images": 26094,
+      "pneumonia": 352,
+      "prevalence": 0.013489691116731815,
+      "% of all images": 23.276600299721686,
+      "% of pneumonia images": 24.615384615384617,
+      "ci95": 0.001399708368054858
+    },
+    "45-59": {
+      "images": 39356,
+      "pneumonia": 430,
+      "prevalence": 0.010925907104380527,
+      "% of all images": 35.106686648112465,
+      "% of pneumonia images": 30.06993006993007,
+      "ci95": 0.0010270551401291264
+    },
+    "60-74": {
+      "images": 23714,
+      "pneumonia": 295,
+      "prevalence": 0.012439908914565236,
+      "% of all images": 21.15357168343681,
+      "% of pneumonia images": 20.62937062937063,
+      "ci95": 0.001410730413771453
+    },
+    "75-100": {
+      "images": 3318,
+      "pneumonia": 37,
+      "prevalence": 0.011151295961422544,
+      "% of all images": 2.9597516591736244,
+      "% of pneumonia images": 2.5874125874125875,
+      "ci95": 0.0035731025103415935
+    }
+  },
+  "by_gender": {
+    "F": {
+      "images": 48776,
+      "pneumonia": 593,
+      "prevalence": 0.012157618500902082,
+      "% of all images": 43.5095982302148,
+      "% of pneumonia images": 41.46853146853147,
+      "ci95": 0.000972570435082141
+    },
+    "M": {
+      "images": 63328,
+      "pneumonia": 837,
+      "prevalence": 0.013216902475997978,
+      "% of all images": 56.4904017697852,
+      "% of pneumonia images": 58.53146853146853,
+      "ci95": 0.0008894752717276955
+    }
+  },
+  "by_view": {
+    "AP": {
+      "images": 44805,
+      "pneumonia": 800,
+      "prevalence": 0.017855150094855485,
+      "% of all images": 39.96735174480839,
+      "% of pneumonia images": 55.94405594405595,
+      "ci95": 0.0012262029455058306
+    },
+    "PA": {
+      "images": 67299,
+      "pneumonia": 630,
+      "prevalence": 0.009361208933267954,
+      "% of all images": 60.03264825519161,
+      "% of pneumonia images": 44.05594405594405,
+      "ci95": 0.0007275710328984501
+    }
+  },
+  "intensity_by_group": {
+    "No Finding": {
+      "n": 100,
+      "mean": 131.25793853759765,
+      "mean_sd": 23.324003365800223,
+      "contrast": 57.96602697035271,
+      "centre_mean": 133.23189396428964
+    },
+    "Pneumonia (only)": {
+      "n": 100,
+      "mean": 121.5159812927246,
+      "mean_sd": 19.925189265499665,
+      "contrast": 59.80958239840911,
+      "centre_mean": 128.38264176434075
+    },
+    "Pneumonia (any)": {
+      "n": 100,
+      "mean": 124.36578460693359,
+      "mean_sd": 21.745416625862244,
+      "contrast": 59.014318363954516,
+      "centre_mean": 133.84735933106947
+    },
+    "Pneumonia + Infiltration": {
+      "n": 100,
+      "mean": 119.43052810668945,
+      "mean_sd": 17.856398230634618,
+      "contrast": 58.0122490545187,
+      "centre_mean": 131.27020776280716
+    },
+    "Pneumonia + Edema": {
+      "n": 100,
+      "mean": 114.6734519958496,
+      "mean_sd": 17.299807828850465,
+      "contrast": 54.93371314241962,
+      "centre_mean": 129.0034640522876
+    },
+    "Pneumonia + Effusion": {
+      "n": 100,
+      "mean": 118.73035186767578,
+      "mean_sd": 17.81246144172864,
+      "contrast": 60.16309249043356,
+      "centre_mean": 131.440870485997
+    },
+    "Infiltration, no pneumonia": {
+      "n": 100,
+      "mean": 122.13279067993165,
+      "mean_sd": 20.42221783074699,
+      "contrast": 59.28849888609121,
+      "centre_mean": 133.31674115456238
+    },
+    "Consolidation, no pneumonia": {
+      "n": 100,
+      "mean": 121.04478118896485,
+      "mean_sd": 18.08736198546266,
+      "contrast": 57.85367365567263,
+      "centre_mean": 132.3953496184321
+    },
+    "Effusion, no pneumonia": {
+      "n": 100,
+      "mean": 126.81606262207032,
+      "mean_sd": 21.719353858845842,
+      "contrast": 59.02291261541186,
+      "centre_mean": 133.78843648446343
+    },
+    "Atelectasis, no pneumonia": {
+      "n": 100,
+      "mean": 129.152335357666,
+      "mean_sd": 20.243474040138487,
+      "contrast": 57.0146735084748,
+      "centre_mean": 134.58547303465147
+    }
+  },
+  "intensity_by_view": {
+    "PA": 126.16524468237797,
+    "AP": 123.40452919458683
+  }
+}
