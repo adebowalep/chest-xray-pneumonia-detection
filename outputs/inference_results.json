@@ -1,0 +1,80 @@
+{
+  "results": [
+    {
+      "file": "test1.dcm",
+      "modality": "DX",
+      "body part": "CHEST",
+      "position": "PA",
+      "validation": "ACCEPTED",
+      "rejection reason": "",
+      "warnings": "ImageType absent",
+      "score": 0.5112646818161011,
+      "threshold": 0.48518720269203186,
+      "prediction": "Pneumonia suspected"
+    },
+    {
+      "file": "test2.dcm",
+      "modality": "DX",
+      "body part": "CHEST",
+      "position": "AP",
+      "validation": "ACCEPTED",
+      "rejection reason": "",
+      "warnings": "ImageType absent",
+      "score": 0.6233139634132385,
+      "threshold": 0.48518720269203186,
+      "prediction": "Pneumonia suspected"
+    },
+    {
+      "file": "test3.dcm",
+      "modality": "DX",
+      "body part": "CHEST",
+      "position": "AP",
+      "validation": "ACCEPTED",
+      "rejection reason": "",
+      "warnings": "ImageType absent",
+      "score": 0.6477987766265869,
+      "threshold": 0.48518720269203186,
+      "prediction": "Pneumonia suspected"
+    },
+    {
+      "file": "test4.dcm",
+      "modality": "DX",
+      "body part": "RIBCAGE",
+      "position": "PA",
+      "validation": "REJECTED",
+      "rejection reason": "Unsupported body part \"RIBCAGE\" (need CHEST)",
+      "warnings": "ImageType absent",
+      "score": null,
+      "threshold": null,
+      "prediction": "not run"
+    },
+    {
+      "file": "test5.dcm",
+      "modality": "CT",
+      "body part": "CHEST",
+      "position": "PA",
+      "validation": "REJECTED",
+      "rejection reason": "Unsupported modality \"CT\" (need DX or CR)",
+      "warnings": "ImageType absent",
+      "score": null,
+      "threshold": null,
+      "prediction": "not run"
+    },
+    {
+      "file": "test6.dcm",
+      "modality": "DX",
+      "body part": "CHEST",
+      "position": "XX",
+      "validation": "REJECTED",
+      "rejection reason": "Unsupported view position \"XX\" (need PA or AP)",
+      "warnings": "ImageType absent",
+      "score": null,
+      "threshold": null,
+      "prediction": "not run"
+    }
+  ],
+  "robustness_tests_passed": 13,
+  "robustness_tests_total": 13,
+  "threshold": 0.48518720269203186,
+  "smoke_test": false
+}
