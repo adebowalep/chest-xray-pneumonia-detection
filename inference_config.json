@@ -1,0 +1,9 @@
+{
+  "img_size": 224,
+  "mean": 0.4843912989771315,
+  "std": 0.2471879265823699,
+  "threshold": 0.48518720269203186,
+  "architecture": "model_architecture.json",
+  "weights": "model_weights.h5",
+  "smoke_test": false
+}
